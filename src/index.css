@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 18% 97%;
+    --foreground: 218 42% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 218 42% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 218 42% 15%;
+
+    --primary: 218 55% 20%;
+    --primary-foreground: 40 20% 96%;
+
+    --secondary: 215 25% 92%;
+    --secondary-foreground: 218 42% 15%;
+
+    --muted: 215 18% 94%;
+    --muted-foreground: 218 12% 46%;
+
+    --accent: 38 72% 50%;
+    --accent-foreground: 218 42% 15%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 218 22% 88%;
+    --input: 218 22% 88%;
+    --ring: 218 55% 20%;
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: Georgia, "Times New Roman", Times, serif;
+  }
+}
+
+@layer components {
+  .section-line {
+    width: 48px;
+    height: 2px;
+    @apply bg-accent;
+  }
+
+  .section-padding {
+    @apply py-16 md:py-24;
+  }
+
+  .section-container {
+    @apply max-w-6xl mx-auto px-5 md:px-8;
+  }
+}
